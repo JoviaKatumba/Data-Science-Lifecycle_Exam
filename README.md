@@ -6,7 +6,7 @@
 **Alignment:** SDG 2 (Zero Hunger), SDG 13 (Climate Action), Uganda National Development Plan IV (2025/26-2029/30)
 
 ## 1. What this project does
-Predicts **next-day rainfall (mm)** for Kampala from the previous day's weather, compares a baseline, a Tweedie GLM (statistical) and a tuned Random Forest (machine learning), mines a text corpus with TF-IDF + K-means, and serves the recommended model in a Streamlit decision-support app.
+It predicts next day rainfall in Kampala based on the previous day's weather data, builds a baseline, a Tweedie GLM (statistical) model and a tuned Random Forest (machine learning) model. It then mines a text corpus using TF-IDF + K-means and serves the recommended model in a Streamlit decision support application.
 
 ## 2. Repository layout
 ```
@@ -56,13 +56,17 @@ Run from the repository root.
 | Tweedie GLM (with interaction) | 4.205 | 2.892 | 0.122 |
 | Optimised Random Forest (recommended) | 4.219 | 2.953 | 0.116 |
 
-Daily rainfall is hard to predict from the previous day alone; models improve on the baseline by about 6% in RMSE.
+The ability to predict daily rainfall from the previous day alone is low and the models offer little improvement over the base level in terms of the RMSE.
 
 ## 7. Ethics, privacy and security
-No personal data, credentials or API keys are stored (Open-Meteo needs no key). Predictions are decision support only and must not replace official UNMA forecasts or warnings.
+The personal data, credentials or API keys are not stored (Open-Meteo needs no key). Also the forecasts and predictions are for decision making purposes only and cannot be used as official UNMA forecasts and warnings.
 
 ## 8. Limitations
-Single location (Kampala); reanalysis not station data; the text corpus is synthetic, so the NLP themes illustrate the method rather than evidence about real reports; low explained variance.
+The limitations are as follows;
+1. It considers only one location (Kampala)
+2. There is no reanalysis of station data
+3. The synthetic text corpus so the NLP topics represent the method and not the evidence of real reports
+4. There is a small amount of explained variance.
 
 ## 9. Authors
 B35097 and B40339, MSc Data Science and Analytics, Uganda Christian University.
