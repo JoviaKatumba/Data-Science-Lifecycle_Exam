@@ -46,7 +46,7 @@ Run from the repository root.
 ## 5. Data sources and collection dates
 | Data | Source | Collected | Notes |
 |---|---|---|---|
-| Hourly weather 2015-01-01 to 2025-12-31 | Open-Meteo Historical Weather API (ERA5 reanalysis), https://open-meteo.com/en/docs/historical-weather-api | **01st December 2026** | Model-derived estimates for Kampala (0.3866 N, 32.5801 E), not UNMA station observations. Attribution: CC BY 4.0. |
+| Hourly weather 2015-01-01 to 2025-12-31 | Open-Meteo Historical Weather API (ERA5 reanalysis), https://open-meteo.com/en/docs/historical-weather-api | **2015-2025** | Model-derived estimates for Kampala (0.3866 N, 32.5801 E), not UNMA station observations. Attribution: CC BY 4.0. |
 | Text corpus (320 documents) | **Synthetic**, template-generated agricultural-advisory sentences about Ugandan rainfall (`is_synthetic = True`) | **03rd December 2026** | Not real news or UNMA publications. See limitations. |
 
 ## 6. Main results (hold-out test set, last 15% of days)
